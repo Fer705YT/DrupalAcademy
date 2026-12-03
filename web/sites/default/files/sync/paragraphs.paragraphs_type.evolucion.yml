@@ -1,0 +1,10 @@
+uuid: a2d0f039-0692-46de-a6aa-13897426a8a1
+langcode: en
+status: true
+dependencies: {  }
+id: evolucion
+label: Evolución
+icon_uuid: null
+icon_default: null
+description: 'Registra una fecha y su valor.'
+behavior_plugins: {  }

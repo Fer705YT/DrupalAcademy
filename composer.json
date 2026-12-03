@@ -26,6 +26,7 @@
         "drupal/login_destination": "^2.0@dev",
         "drupal/login_security": "^2.0",
         "drupal/metatag": "^2.2",
+        "drupal/paragraphs": "^1.23",
         "drupal/pathauto": "^1.15",
         "drupal/seckit": "^2.0",
         "drupal/seo_checklist": "^5.2",

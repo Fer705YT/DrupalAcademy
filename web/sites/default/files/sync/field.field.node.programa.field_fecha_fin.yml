@@ -1,0 +1,21 @@
+uuid: 83bcd36f-d9bd-4ae4-a6a3-002440518c95
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_fecha_fin
+    - node.type.programa
+  module:
+    - datetime
+id: node.programa.field_fecha_fin
+field_name: field_fecha_fin
+entity_type: node
+bundle: programa
+label: 'Fecha fin'
+description: 'Indica la fecha de fin del proyecto'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

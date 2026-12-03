@@ -1,0 +1,22 @@
+uuid: 3d68843b-194c-4d79-9889-77a05fc5f999
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_descripcion
+    - node.type.programa
+  module:
+    - text
+id: node.programa.field_descripcion
+field_name: field_descripcion
+entity_type: node
+bundle: programa
+label: Descripción
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

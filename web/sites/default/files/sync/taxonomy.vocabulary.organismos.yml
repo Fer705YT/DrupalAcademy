@@ -1,0 +1,9 @@
+uuid: 0140070c-e37c-45cf-9e1a-411b493cffea
+langcode: es
+status: true
+dependencies: {  }
+name: Organismos
+vid: organismos
+description: 'Organismos de los proyectos.'
+weight: 0
+new_revision: false
